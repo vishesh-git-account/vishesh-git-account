@@ -4,12 +4,12 @@
 
 I enjoy building software systems and solving challenging algorithmic problems.
 
-My interests include **Software Engineering, Distributed Systems, Backend Development, and Data Structures & Algorithms**.
+My interests include **Software Engineering, Full Stack Development, and Data Structures & Algorithms**.
 
 - 🎓 B.Tech in Computer Science @ IIEST Shibpur
 - 📊 CGPA: **8.43/10.0**
-- 🧠 LeetCode **Knight** — Max Rating **1947**
-- 💻 **900+** algorithmic problems solved
+- 🧠 LeetCode **Knight** — Max Rating **1972**
+- 💻 **1000+** algorithmic problems solved
 - 🏆 Codeforces **Specialist** — Max Rating **1424**
 - ⭐ CodeChef **3-Star**
 
@@ -19,16 +19,16 @@ My interests include **Software Engineering, Distributed Systems, Backend Develo
 
 **Languages**
 
-C/C++ · Java · Python · JavaScript · SQL
+C/C++ · Python · JavaScript · SQL
 
 **Software Engineering**
 
 Data Structures & Algorithms · Object-Oriented Programming · Operating Systems ·
-System Design · Database Management · REST APIs · SDLC · Computer Networks
+System Design · Database Management · REST APIs · Computer Networks
 
-**Backend & Distributed Systems**
+**Backend Development**
 
-Node.js · Express.js · MongoDB · Redis · Socket.io
+Node.js · Express.js · MongoDB · Socket.io · FastAPI
 
 **Frontend**
 
@@ -57,7 +57,7 @@ real-time updates, and scalable data access.
 - Rate limiting, debounced queries, and automated cleanup jobs
 - Stripe API integration for payment workflows
 
-**Tech:** MERN · Stripe API · Socket.io · MongoDB · Redis
+**Tech:** MERN · Stripe API · Socket.io · MongoDB · Node-Cache
 
 ---
 
@@ -99,7 +99,7 @@ A full-stack real-time chat application built with React, Node.js, Express, Mong
 
 | Platform | Achievement |
 |----------|-------------|
-| **LeetCode** | Knight · 1972 · 650+ problems |
+| **LeetCode** | Knight · 1972 · 750+ problems |
 | **Codeforces** | Specialist · 1424 · 250+ problems |
 | **CodeChef** | 3-Star · 200+ problems|
 
@@ -124,3 +124,4 @@ B.Sc. (Hons.) Mathematics
 [LinkedIn](https://www.linkedin.com/in/vishesh-kumar-58098a328) ·
 [LeetCode](https://leetcode.com/u/vishesh004/) ·
 [Codeforces](https://codeforces.com/profile/IronMindY)
+[GitHub](https://github.com/vishesh-git-account)
