@@ -2,6 +2,9 @@
 
 ### Computer Science Undergraduate @ IIEST Shibpur
 
+> 🤖 **Want to know more about me interactively?**
+> Chat with my [**AI Portfolio Assistant**](https://ai-portfolio-assistant-sigma.vercel.app/) — ask about my projects, skills, competitive programming, or background and get instant answers!
+
 I enjoy building software systems and solving challenging algorithmic problems.
 
 My interests include **Software Engineering, Full Stack Development, and Data Structures & Algorithms**.
@@ -101,7 +104,7 @@ A full-stack real-time chat application built with React, Node.js, Express, Mong
 |----------|-------------|
 | **LeetCode** | Knight · 1972 · 750+ problems |
 | **Codeforces** | Specialist · 1424 · 250+ problems |
-| **CodeChef** | 3-Star · 200+ problems|
+| **CodeChef** | 3-Star · 200+ problems |
 
 ---
 
@@ -121,7 +124,8 @@ B.Sc. (Hons.) Mathematics
 
 ## 📫 Connect With Me
 
+[AI Assistant](https://<YOUR-VERCEL-URL>) ·
 [LinkedIn](https://www.linkedin.com/in/vishesh-kumar-58098a328) ·
 [LeetCode](https://leetcode.com/u/vishesh004/) ·
-[Codeforces](https://codeforces.com/profile/IronMindY)
+[Codeforces](https://codeforces.com/profile/IronMindY) ·
 [GitHub](https://github.com/vishesh-git-account)
